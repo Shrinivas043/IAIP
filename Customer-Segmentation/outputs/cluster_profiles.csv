@@ -1,0 +1,6 @@
+Cluster,Age,Annual Income (k$),Spending Score (1-100),Count,% of Customers,Segment Label
+0,36.4,26.5,78.7,35,17.5,Impulsive / Budget Spenders
+1,38.0,23.5,20.1,49,24.5,Low Engagement
+2,37.4,86.4,88.1,40,20.0,Premium / High-Value
+3,41.2,86.2,15.6,33,16.5,Frugal High-Earners
+4,39.6,54.0,49.3,43,21.5,Frugal High-Earners

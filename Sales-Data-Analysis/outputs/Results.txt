@@ -1,0 +1,98 @@
+1.Total Sales Revenue:
+10032628.85
+
+2.Monthly Sales Trend:
+Month_Name
+April         669390.96
+August        659310.57
+December      634679.12
+February      810441.90
+January       785874.44
+July          514875.97
+June          454756.78
+March         754501.39
+May           923972.56
+November     2118885.67
+October      1121215.22
+September     584724.27
+Name: SALES, dtype: float64
+
+3.Year Wise Sales:
+YEAR_ID
+2003    3516979.54
+2004    4724162.60
+2005    1791486.71
+Name: SALES, dtype: float64
+
+4.Product Line Analysis:
+PRODUCTLINE
+Classic Cars        3919615.66
+Motorcycles         1166388.34
+Planes               975003.57
+Ships                714437.13
+Trains               226243.47
+Trucks and Buses    1127789.84
+Vintage Cars        1903150.84
+Name: SALES, dtype: float64
+
+5.Top 10 Customers:
+CUSTOMERNAME
+Euro Shopping Channel           912294.11
+Mini Gifts Distributors Ltd.    654858.06
+Australian Collectors, Co.      200995.41
+Muscle Machine Inc              197736.94
+La Rochelle Gifts               180124.90
+Dragon Souveniers, Ltd.         172989.68
+Land of Toys Inc.               164069.44
+The Sharp Gifts Warehouse       160010.27
+AV Stores, Co.                  157807.81
+Anna's Decorations, Ltd         153996.13
+Name: SALES, dtype: float64
+
+6.Top Countries by Sales:
+COUNTRY
+USA            3627982.83
+Spain          1215686.92
+France         1110916.52
+Australia       630623.10
+UK              478880.46
+Italy           374674.31
+Finland         329581.91
+Norway          307463.70
+Singapore       288488.41
+Denmark         245637.15
+Canada          224078.56
+Germany         220472.09
+Sweden          210014.21
+Austria         202062.53
+Japan           188167.81
+Switzerland     117713.56
+Belgium         108412.62
+Philippines      94015.73
+Ireland          57756.43
+Name: SALES, dtype: float64
+
+7.Deal Size Distribution:
+DEALSIZE
+Large     1302119.26
+Medium    6087432.24
+Small     2643077.35
+Name: SALES, dtype: float64
+
+8.Quarterly Sales Trend:
+QTR_ID
+1    2350817.73
+2    2048120.30
+3    1758910.81
+4    3874780.01
+Name: SALES, dtype: float64
+
+9.Correlation Heatmap:
+                 QUANTITYORDERED  PRICEEACH     SALES      MSRP
+QUANTITYORDERED         1.000000   0.005564  0.551426  0.017881
+PRICEEACH               0.005564   1.000000  0.657841  0.670625
+SALES                   0.551426   0.657841  1.000000  0.635239
+MSRP                    0.017881   0.670625  0.635239  1.000000
+
+10.Best Product Line: Classic Cars
+Sales: 3919615.66
