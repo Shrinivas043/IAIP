@@ -1,21 +1,23 @@
-# Sales Data Analysis
+# IAIP Internship Projects
 
-## Objective
-Analyze sales data to identify trends, seasonal effects, and product performance.
+This repository contains the projects completed during my IAIP Internship.
 
-## Tools Used
-- Python
-- Pandas
-- Matplotlib
-- Seaborn
-- Excel
+## Project 1: Sales Data Analysis
 
-## Dataset
-Kaggle Sales Data Sample Dataset
+* Analyzed sales data to identify trends, seasonal effects, and product performance.
+* Tools: Python, Pandas, Matplotlib, Seaborn, Excel.
 
-## Features
-- Monthly Sales Trend
-- Product Analysis
-- Country-wise Sales
-- Seasonal Analysis
-- Correlation Analysis
+## Project 2: Customer Segmentation
+
+* Built a customer segmentation model using the K-Means clustering algorithm.
+* Tools: Python, Pandas, Scikit-learn, Matplotlib, Streamlit.
+
+## Repository Structure
+
+```text
+IAIP/
+├── Sales-Data-Analysis/
+├── Customer-Segmentation/
+└── README.md
+```
+
